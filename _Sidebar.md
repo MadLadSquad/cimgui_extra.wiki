@@ -2,4 +2,4 @@
 - [Installation and configuration](https://github.com/MadLadSquad/cimgui_extra/wiki/Installation-and-configuration)
 - [Common structures](https://github.com/MadLadSquad/cimgui_extra/wiki/Common-structures)
 - [Knobs](https://github.com/MadLadSquad/cimgui_extra/wiki/Knobs)
-- Toggles
+- [Toggles](https://github.com/MadLadSquad/cimgui_extra/wiki/Toggles)
