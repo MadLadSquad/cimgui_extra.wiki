@@ -1,4 +1,5 @@
 - [Home](https://github.com/MadLadSquad/cimgui_extra/wiki/Home)
 - [Installation and configuration](https://github.com/MadLadSquad/cimgui_extra/wiki/Installation-and-configuration)
+- [Common structures](https://github.com/MadLadSquad/cimgui_extra/wiki/Common-structures)
 - Toggles
 - Knobs
