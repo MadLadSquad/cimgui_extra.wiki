@@ -3,3 +3,4 @@
 - [Common structures](https://github.com/MadLadSquad/cimgui_extra/wiki/Common-structures)
 - [Knobs](https://github.com/MadLadSquad/cimgui_extra/wiki/Knobs)
 - [Toggles](https://github.com/MadLadSquad/cimgui_extra/wiki/Toggles)
+- [Spinners](https://github.com/MadLadSquad/cimgui_extra/wiki/Spinners)
