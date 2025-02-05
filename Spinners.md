@@ -1,4 +1,4 @@
-We provide a hand-written version of the popular [imspinner](https://github.com/dalerank/imspinner) library. To compile it, add `imspinner.h` into your header include path.
+We provide a hand-written version of the popular [imspinner](https://github.com/dalerank/imspinner) library. To compile it, add `imspinner.h` to your header include path.
 
 The file contains all functions from the [imspinner](https://github.com/dalerank/imspinner) library with the following changes:
 
