@@ -1,6 +1,6 @@
-We have made a hand-written C wrapper on top of the [imgui_toggle](https://github.com/cmdwtf/imgui_toggle) library. All you need to use it, is have the `imgui_toggle.h` file in your include path.
+We have made a hand-written C wrapper on top of the [imgui_toggle](https://github.com/cmdwtf/imgui_toggle) library. To use it, add the `imgui_toggle.h` header file in your include path.
 
-It looks like this:
+The `cimgui_toggle.h` header looks like this:
 ```cpp
 typedef enum ImGui_ToggleFlags_
 {
