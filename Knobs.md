@@ -1,6 +1,6 @@
 We have made a hand-written version of the popular [imgui-knobs](https://github.com/altschuler/imgui-knobs) library. To compile it, you need to add the `imgui-knobs.h` header to your header include path.
 
-The `cimgui-knobs` header looks like this:
+The `cimgui-knobs.h` header looks like this:
 ```cpp
 typedef enum ImGuiKnob_Flags_
 {
