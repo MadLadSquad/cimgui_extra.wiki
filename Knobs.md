@@ -35,8 +35,8 @@ bool ImGuiKnobs_KnobEx(const char* label, float* p_value, float v_min, float v_m
 bool ImGuiKnobs_KnobInt(const char* label, int* p_value, int v_min, int v_max);
 bool ImGuiKnobs_KnobIntEx(const char* label, int* p_value, int v_min, int v_max, float speed, const char* format, ImGuiKnob_Variant variant, float size, ImGuiKnob_Flags flags, int steps, float angle_min, float angle_max);
 ```
-As you can see the major differences in the API between the C and C++ one are:
+As you can see, the major differences in the API between the C and C++ versions are:
 
 1. The `ImGuiKnobs` namespace is replaced by prefixing functions with `ImGuiKnobs_`
-1. Default arguments are missing(can be seen as a comment in the header for reference)
-1. Enum members are prefixed with `C` for avoiding compilation clashes with the regular `imgui-knobs` library
+1. Default arguments are missing (can be seen as a comment in the header for reference)
+1. Enum members are prefixed with `C` to avoid compilation clashes with the regular `imgui-knobs` library

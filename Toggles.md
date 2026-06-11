@@ -87,4 +87,4 @@ As you can see, we have implemented custom compatibility structs that are design
 
 1. All structures in the `ImGui` namespace are prefixed with `ImGui_`.
 1. Default arguments are missing because they're not supported in C. You can use the comments in the header file for reference.
-1. All enum members are prefixed with `C`, in order to avoid conflicts with the normal `imgui_toggle` library.
+1. All enum members are prefixed with `C` in order to avoid conflicts with the normal `imgui_toggle` library.
