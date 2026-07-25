@@ -1,6 +1,6 @@
 We have made a hand-written C wrapper on top of the [imgui_toggle](https://github.com/cmdwtf/imgui_toggle) library. To use it, add the `imgui_toggle.h` header file in your include path.
 
-The `cimgui_toggle.h` header looks like this:
+The `cimgui_toggles.h` header looks like this:
 ```cpp
 typedef enum ImGui_ToggleFlags_
 {
@@ -50,7 +50,7 @@ typedef struct ImGui_TogglePalette
     CImXVec4 frameBorder;
     CImXVec4 frameShadow;
     CImXVec4 knobBorder;
-    CImXVec4 knobHoverShadow;
+    CImXVec4 knobShadow;
     CImXVec4 A11yGlyph;
 } ImGui_TogglePalette;
 
